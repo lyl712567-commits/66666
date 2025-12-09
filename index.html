@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《心灵奇旅》电影推荐 - 首页</title>
+    <link rel="stylesheet" href="./web/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <nav>
+            <a href="./index.html" class="logo">《心灵奇旅》</a>
+            <ul class="nav-links">
+                <li><a href="./index.html"><i class="fas fa-home"></i> 首页</a ></li>
+                <li><a href="./web/about.html"><i class="fas fa-film"></i> 内容简介</a ></li>
+                <li><a href="./web/characters.html"><i class="fas fa-users"></i> 角色介绍</a ></li>
+                <li><a href="./web/impact.html"><i class="fas fa-trophy"></i> 电影影响</a ></li>
+                <li><a href="./web/comments.html"><i class="fas fa-comments"></i> 互动交流</a ></li>
+            </ul>
+            <div class="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主要内容 -->
+    <main class="container">
+        <section class="hero">
+            <h1 class="page-title">《心灵奇旅》<br>发现生命中的火花</h1>
+          <img class="poster-img" src="./image/微信图片_20251208224744_8_377.jpg" alt="《心灵奇旅》海报"/>
+<div class="content-box movie-info">
+        <h2>一部关于生命意义的动画杰作</h2>
+        <p>《心灵奇旅》是皮克斯动画工作室于2020年推出的动画电影，由彼特·道格特执导。影片讲述了一名中学音乐教师乔伊·高纳在即将实现音乐梦想时意外离世，他的灵魂与一个厌世的灵魂22号相遇，两人携手返回现实世界寻找生命意义的故事。</p >
+        <p>这部电影以其深刻的哲学思考、精美的视觉效果和动人的音乐，赢得了全球观众和评论家的广泛赞誉。</p >
+                
+        <h3>为什么推荐《心灵奇旅》？</h3>
+        <ul>
+            <li>荣获第93届奥斯卡金像奖最佳动画长片和最佳原创配乐</li>
+            <li>深刻探讨生命意义与人生目标</li>
+            <li>视觉风格独特，创造性地描绘了"生之来处"</li>
+            <li>适合所有年龄段观众，富有启发性</li>
+        </ul>
+                
+        <a href="./web/about.html" class="cta-button">了解更多 &raquo;</a >
+      </div>
+        </section>
+        
+        <section class="content-box">
+            <h2>快速导航</h2>
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin-top: 20px;">
+                <a href="./web/about.html" style="text-align: center; text-decoration: none; color: #2a3b5c;">
+                    <div style="background-color: #ffcc00; width: 150px; height: 150px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
+                        <i class="fas fa-film fa-3x"></i>
+                    </div>
+                    <p>内容简介</p >
+                </a >
+                
+                <a href="./web/characters.html" style="text-align: center; text-decoration: none; color: #2a3b5c;">
+                    <div style="background-color: #ffcc00; width: 150px; height: 150px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
+                        <i class="fas fa-users fa-3x"></i>
+                    </div>
+                    <p>角色介绍</p >
+                </a >
+                
+                <a href="./web/impact.html" style="text-align: center; text-decoration: none; color: #2a3b5c;">
+                    <div style="background-color: #ffcc00; width: 150px; height: 150px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
+                        <i class="fas fa-trophy fa-3x"></i>
+                    </div>
+                    <p>电影影响</p >
+                </a >
+                
+                <a href="./web/comments.html" style="text-align: center; text-decoration: none; color: #2a3b5c;">
+                    <div style="background-color: #ffcc00; width: 150px; height: 150px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
+                        <i class="fas fa-comments fa-3x"></i>
+                    </div>
+                    <p>互动交流</p >
+
+                </a >
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2023 《心灵奇旅》推荐网站 | 本网站为电影爱好者制作，仅供学习交流使用</p >
+    </footer>
+
+    <script>
+        // 移动端菜单切换
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

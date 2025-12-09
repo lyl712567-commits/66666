@@ -1,0 +1,674 @@
+/* ====== 基础样式 ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #c3e7ff;
+    color: #333;
+    line-height: 1.6;
+    padding-top: 70px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ====== 导航栏样式 ====== */
+header {
+    background-color: #2a3b5c;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.logo {
+    color: #ffcc00;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffcc00;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.hamburger div {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    margin: 5px 0;
+}
+
+/* ====== 页脚样式 ====== */
+footer {
+    background-color: #2a3b5c;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* ====== 通用内容样式 ====== */
+.page-title {
+    text-align: center;
+    color: #2a3b5c;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #ffcc00;
+}
+
+.content-box {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== 首页特定样式 ====== */
+.hero {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.poster-img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.movie-info {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #ffcc00;
+    color: #2a3b5c;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #2a3b5c;
+    color: #ffcc00;
+    transform: translateY(-3px);
+}
+
+/* ====== 角色介绍页面样式 ====== */
+/* 角色网格布局 */
+.character-grid {
+    display: grid;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.character-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.character-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* 角色图片容器 */
+.character-image-container {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+    background: linear-gradient(145deg, #e8f4ff 0%, #d4e9ff 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.character-real-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.character-placeholder {
+    text-align: center;
+    padding: 30px 20px;
+    color: #2a3b5c;
+    width: 100%;
+}
+
+.character-placeholder-icon {
+    font-size: 70px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.character-card:hover .character-real-image {
+    transform: scale(1.08);
+}
+
+/* 图片悬停提示 */
+.image-instruction {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(42, 59, 92, 0.95), rgba(42, 59, 92, 0.85));
+    color: #ffcc00;
+    padding: 12px;
+    text-align: center;
+    font-size: 0.85em;
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+    backdrop-filter: blur(4px);
+    border-top: 1px solid rgba(255, 204, 0, 0.3);
+}
+
+.character-image-container:hover .image-instruction {
+    transform: translateY(0);
+}
+
+/* 角色信息区域 */
+.character-info {
+    padding: 25px;
+}
+
+.character-info h3 {
+    color: #2a3b5c;
+    margin-bottom: 12px;
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+.character-info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f0f5ff;
+}
+
+.character-tag {
+    background: linear-gradient(135deg, #ffcc00 0%, #ffd633 100%);
+    color: #2a3b5c;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 3px 8px rgba(255, 204, 0, 0.2);
+}
+
+.character-info p {
+    color: #4a5568;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.character-info p strong {
+    color: #2a3b5c;
+}
+
+.file-name {
+    font-family: 'Courier New', monospace;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 204, 0, 0.4);
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+}
+
+.image-size-note {
+    font-size: 0.85em;
+    color: #718096;
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #edf2f7;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.image-size-note i {
+    color: #ffcc00;
+}
+
+/* ====== 电影影响页面样式 ====== */
+.awards-list {
+    list-style-type: none;
+}
+
+.awards-list li {
+    background-color: #f8fbff;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-left: 5px solid #ffcc00;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.awards-list li:hover {
+    background-color: #f0f7ff;
+}
+
+/* ====== 互动交流页面样式 ====== */
+.comment-form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #2a3b5c;
+    font-size: 1.05em;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #ffcc00;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 204, 0, 0.15);
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #ffcc00 0%, #ffd633 100%);
+    color: #2a3b5c;
+    border: none;
+    padding: 14px 36px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 12px rgba(255, 204, 0, 0.25);
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(255, 204, 0, 0.35);
+}
+
+.comment {
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    border-left: 6px solid #2a3b5c;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s;
+}
+
+.comment:hover {
+    transform: translateX(5px);
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #718096;
+    font-size: 0.95em;
+}
+
+.comment-author {
+    font-weight: bold;
+    color: #2a3b5c;
+    font-size: 1.1em;
+}
+
+/* ====== 响应式设计 ====== */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        position: fixed;
+        background-color: #2a3b5c;
+        width: 100%;
+        top: 70px;
+        left: 0;
+        padding: 20px;
+        display: none;
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links li {
+        margin: 12px 0;
+    }
+    
+    .character-grid {
+        gap: 25px;
+    }
+    
+    .hamburger {
+        display: block;
+    }
+    
+    /* 角色卡片在移动端的调整 */
+    .character-image-container {
+        height: 280px;
+    }
+    
+    .character-info-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .character-tag {
+        align-self: flex-start;
+    }
+    
+    .character-info {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 60px;
+    }
+    
+    .container {
+        padding: 15px;
+        width: 95%;
+    }
+    
+    .page-title {
+        font-size: 1.5em;
+        margin-bottom: 25px;
+    }
+    
+    .character-image-container {
+        height: 240px;
+    }
+    
+    .character-placeholder-icon {
+        font-size: 50px;
+    }
+    
+    .cta-button {
+        padding: 10px 22px;
+        font-size: 0.9em;
+        margin-top: 15px;
+        width: 100%;
+        text-align: center;
+        margin-left: 0 !important;
+        margin-bottom: 10px;
+    }
+    
+    .character-info h3 {
+        font-size: 1.3em;
+    }
+}
+
+/* 动画效果 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.character-card {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.character-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.character-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.character-card:nth-child(4) {
+    animation-delay: 0.3s;
+}
+/* ====== 角色卡片 - 全新样式 ====== */
+
+/* 卡片图像包装器 - 修复所有图片位置问题 */
+.card-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 75%; /* 创建4:3的宽高比 (300/400=0.75) */
+    background: linear-gradient(145deg, #e6f2ff 0%, #cce5ff 100%);
+    border-radius: 12px 12px 0 0;
+    overflow: hidden;
+}
+
+/* 主图片样式 */
+.card-main-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 关键：保持比例，裁剪多余部分 */
+    transition: transform 0.6s ease;
+    z-index: 2; /* 确保图片在占位符之上 */
+}
+
+/* 图片占位符 - 仅在图片加载失败时显示 */
+.card-image-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #2a3b5c;
+    z-index: 1; /* 在图片之下 */
+    padding: 20px;
+    text-align: center;
+}
+
+/* 当图片正常显示时，隐藏占位符 */
+
+
+/* 占位符图标 */
+.placeholder-icon {
+    font-size: 64px;
+    margin-bottom: 15px;
+    opacity: 0.8;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+/* 占位符文本 */
+.placeholder-text {
+    font-size: 1.4em;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #2a3b5c;
+}
+
+.placeholder-subtext {
+    font-size: 0.9em;
+    color: #5a6b8c;
+    opacity: 0.8;
+}
+
+/* 卡片信息区域 */
+.card-info {
+    padding: 25px;
+    background-color: #fff;
+}
+
+/* 卡片标题行 */
+.card-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f0f5ff;
+}
+
+.card-title-row h3 {
+    color: #2a3b5c;
+    margin: 0;
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+/* 卡片徽章 */
+.card-badge {
+    background: linear-gradient(135deg, #ffcc00 0%, #ffd633 100%);
+    color: #2a3b5c;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 3px 8px rgba(255, 204, 0, 0.2);
+}
+
+/* 卡片描述 */
+.card-description {
+    color: #4a5568;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+/* 卡片注释 */
+.card-note {
+    font-size: 0.85em;
+    color: #718096;
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #edf2f7;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-note i {
+    color: #ffcc00;
+}
+
+/* 卡片悬停效果 */
+.character-card:hover .card-main-image {
+    transform: scale(1.08);
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .card-image-wrapper {
+        padding-bottom: 80%; /* 在移动端稍微调整比例 */
+    }
+    
+    .card-title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .card-badge {
+        align-self: flex-start;
+    }
+    
+    .placeholder-icon {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card-image-wrapper {
+        padding-bottom: 85%;
+    }
+    
+    .placeholder-icon {
+        font-size: 48px;
+    }
+    
+    .placeholder-text {
+        font-size: 1.2em;
+    }
+    
+    .card-info {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>剧情介绍 - 心灵奇旅</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html" class="logo">《心灵奇旅》</a>
+            <ul class="nav-links">
+                <li><a href="../index.html"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="./about.html" class="active"><i class="fas fa-film"></i> 剧情介绍</a></li>
+                <li><a href="./characters.html"><i class="fas fa-users"></i> 主要人物</a></li>
+                <li><a href="./impact.html"><i class="fas fa-trophy"></i> 电影影响</a></li>
+                <li><a href="./comments.html"><i class="fas fa-comments"></i> 交流互动</a></li>
+            </ul>
+            <div class="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">剧情介绍</h1>
+
+        <section class="content-box">
+            <h2>故事梗概</h2>
+            <p>乔伊·高纳是一位中学音乐教师，他的真正梦想是成为一名爵士乐钢琴家。当他终于获得了一个梦寐以求的演出机会时，却意外掉入下水道“死亡”，他的灵魂来到了一个奇幻的地方——“生之来处”。</p>
+            <p>在那里，灵魂们获得培训，在前往地球之前获得他们的个性特点和兴趣。决心要回到地球生活的乔伊认识了一个早熟的灵魂“22号”，22号一直找不到自己对于人类生活的兴趣。随着乔伊不断试图向22号展示生命的精彩之处，他也领悟到一些人生终极问题的答案。</p>
+        </section>
+
+        <section class="content-box">
+            <h2>关键情节</h2>
+            <ul style="list-style-type: none;">
+                <li style="background-color: rgba(0,30,60,0.7); margin-bottom: 10px; padding: 15px; border-radius: 8px; border-left: 4px solid #ffcc00;">
+                    <strong>梦想成真的前夕</strong> - 乔伊获得与著名爵士乐手多茜娅·威廉姆斯同台演出的机会
+                </li>
+                <li style="background-color: rgba(0,30,60,0.7); margin-bottom: 10px; padding: 15px; border-radius: 8px; border-left: 4px solid #ffcc00;">
+                    <strong>意外离世</strong> - 乔伊掉入下水道，灵魂进入“生之来处”
+                </li>
+                <li style="background-color: rgba(0,30,60,0.7); margin-bottom: 10px; padding: 15px; border-radius: 8px; border-left: 4px solid #ffcc00;">
+                    <strong>遇见22号</strong> - 在“生之来处”遇到对地球生活毫无兴趣的灵魂22号
+                </li>
+                <li style="background-color: rgba(0,30,60,0.7); margin-bottom: 10px; padding: 15px; border-radius: 8px; border-left: 4px solid #ffcc00;">
+                    <strong>重返地球</strong> - 乔伊和22号意外回到地球，但22号进入了乔伊的身体，而乔伊变成了一只猫
+                </li>
+                <li style="background-color: rgba(0,30,60,0.7); margin-bottom: 10px; padding: 15px; border-radius: 8px; border-left: 4px solid #ffcc00;">
+                    <strong>寻找火花</strong> - 22号在乔伊的身体里体验生活，逐渐发现生命的美好
+                </li>
+                <li style="background-color: rgba(0,30,60,0.7); margin-bottom: 10px; padding: 15px; border-radius: 8px; border-left: 4px solid #ffcc00;">
+                    <strong>演出与领悟</strong> - 乔伊最终实现梦想，却发现成功并没有带来预期的满足感
+                </li>
+                <li style="background-color: rgba(0,30,60,0.7); margin-bottom: 10px; padding: 15px; border-radius: 8px; border-left: 4px solid #ffcc00;">
+                    <strong>生命的真谛</strong> - 乔伊领悟到生命的意义不在于追求宏伟目标，而在于享受当下的每一刻
+                </li>
+            </ul>
+        </section>
+
+        <div class="content-box" style="text-align: center;">
+            <a href="./characters.html" class="cta-button">认识主要人物 &raquo;</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 《心灵奇旅》电影推荐 | 本网站仅供学习交流</p>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

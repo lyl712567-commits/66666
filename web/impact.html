@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电影影响 - 心灵奇旅</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html" class="logo">《心灵奇旅》</a>
+            <ul class="nav-links">
+                <li><a href="../index.html"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="about.html"><i class="fas fa-film"></i> 剧情介绍</a></li>
+                <li><a href="characters.html"><i class="fas fa-users"></i> 主要人物</a></li>
+                <li><a href="impact.html" class="active"><i class="fas fa-trophy"></i> 电影影响</a></li>
+                <li><a href="comments.html"><i class="fas fa-comments"></i> 交流互动</a></li>
+            </ul>
+            <div class="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">电影影响</h1>
+
+        <section class="content-box">
+            <h2>获奖情况</h2>
+            <ul class="awards-list">
+                <li>第93届奥斯卡金像奖 - 最佳动画长片</li>
+                <li>第93届奥斯卡金像奖 - 最佳原创配乐</li>
+                <li>第78届金球奖 - 最佳动画长片</li>
+                <li>第74届英国电影学院奖 - 最佳动画片</li>
+                <li>第48届安妮奖 - 最佳动画长片</li>
+                <li>第25届美国艺术指导工会奖 - 最佳动画电影艺术指导</li>
+            </ul>
+        </section>
+
+        <section class="content-box">
+            <h2>影评与反响</h2>
+            <p>《心灵奇旅》上映后获得了广泛的好评，许多评论家称赞其深刻的主题、精美的动画和感人的故事。影片在烂番茄网站上获得了95%的新鲜度，在Metacritic上获得了83分的高分。</p>
+            <div class="feature-box" style="margin-top: 20px;">
+                <h3>专业评价</h3>
+                <p>“《心灵奇旅》是皮克斯最成熟、最深思熟虑的作品之一，它探讨了存在主义问题，却没有失去其温暖和幽默。” - 《纽约时报》</p>
+                <p>“这部电影提醒我们，生活不仅仅是追求宏伟目标，而是享受当下的每一刻。” - 《卫报》</p>
+            </div>
+        </section>
+
+        <section class="content-box">
+            <h2>人生启示</h2>
+            <div class="features">
+                <div class="feature-box">
+                    <h3>生命的火花</h3>
+                    <p>电影提出“火花”不是人生的目标或目的，而是对生活本身的热情。我们不需要宏伟的目标来证明生命的价值，日常生活中的美好时刻同样珍贵。</p>
+                </div>
+                <div class="feature-box">
+                    <h3>活在当下</h3>
+                    <p>乔伊最终明白，他一直等待的“完美时刻”其实就在当下。生命的意义不在于到达某个目的地，而在于旅程本身。</p>
+                </div>
+                <div class="feature-box">
+                    <h3>接纳不完美</h3>
+                    <p>22号教会乔伊，生命中的不完美和失败也是生活的一部分，正是这些经历塑造了我们独特的个性。</p>
+                </div>
+                <div class="feature-box">
+                    <h3>平凡中的非凡</h3>
+                    <p>电影提醒我们，披萨的味道、地铁通风口的凉风、一片飘落的树叶——这些平凡的瞬间中蕴含着生命的奇迹。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 《心灵奇旅》电影推荐 | 本网站仅供学习交流</p>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
